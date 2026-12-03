@@ -5,7 +5,7 @@
 
 <img src="gif.gif" width="250" align="right">
 
-<h3># Tech Stack & Tools</h3>
+<h3>Tech Stack & Tools</h3>
 
 <ul>
   <li>
@@ -49,7 +49,7 @@
   </li>
 </ul>
 
-<h3># GitHub Analytics</h3>
+<h3>GitHub Analytics</h3>
 
 <br>
 
